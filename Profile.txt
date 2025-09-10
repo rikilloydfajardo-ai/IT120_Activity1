@@ -1,0 +1,9 @@
+FirstName: Riki Lloyd
+MiddleName: Tabanao
+LastName: Fajardo
+Age: 20
+Birthdate: October 11, 2004
+BirthPlace: Lower Bicutan, Taguig City
+Religion: Born Again
+Father's Name: Ricky E. Fajardo
+Mother's Name: Lorna T. Fajardo
